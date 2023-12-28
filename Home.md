@@ -4,7 +4,7 @@ Welcome to the 8thAxis-AOT wiki!
 
 This wiki is created to organise AoT development.
 
-## All AoT commands
+## All AoT plugin commands
 
 * `/aot:addrangedtitanweapon <Armor damage multiplier>` Add held firearm to thunderspear list
 * `/aot:checkshifter` gives username string + owned/used forms
