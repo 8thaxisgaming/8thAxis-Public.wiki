@@ -38,7 +38,6 @@ This wiki is created to organise AoT development.
 ## Debug Commands
 * `/aot:warptitan` Teleport your own titan to target block
 * `/aot:testreturnline` Test raycast
-* `/aot:getcombinedid` Get combined ID for falling block entities
 * `/aot:loadolddata` Deprecated command (Don't touch)
 * `/aot:migratedata` Deprecated command (Don't touch)
 * `/aot:debugboard` Deprecated command ?
