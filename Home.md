@@ -24,7 +24,7 @@ Note some player facing commands will require either OP or `aot.moderation` to s
 | /tks (player)          | Show titan kill stats of self/other player                                           | aot.enabled |
 | /toptks                | Show players with top tks total stat                                                 | aot.enabled |
 | /setform               | List your own titan forms and select shift form when shift is used with no arguments | aot.enabled |
-| /writetks              | Export tks stats to held blank writable book of self/other player                    | aot.enabled |
+| /writetks (player)     | Export tks stats to held blank writable book of self/other player                    | aot.enabled |
 
 ### Staff Commands
 
@@ -32,18 +32,18 @@ Note some player facing commands will require either OP or `aot.moderation` to s
 | ---------------------------------------------- | ----------------------------------------------------------------------- | ------------------ |
 | /aot help                                      | Show list of commands                                                   | None               |
 | /aot reload                                    | Reload plugin configuration                                             | server.maintenance |
-| /aot giveitem <id> <player>                    | Give specified player a plugin item                                     | server.maintenance |
-| /aot getitem <id>                              | Get a plugin item                                                       | server.maintenance |
-| /aot giveform <type> <player>                  | Grants player shifter form                                              | server.maintenance |
-| /aot removeform <type> <player>                | Remove player's shifter form                                            | server.maintenance |
+| /aot giveitem \<id\> \<player\>                | Give specified player a plugin item                                     | server.maintenance |
+| /aot getitem \<id\>                            | Get a plugin item                                                       | server.maintenance |
+| /aot giveform \<type\> \<player\>              | Grants player shifter form                                              | server.maintenance |
+| /aot removeform \<type\> \<player\>            | Remove player's shifter form                                            | server.maintenance |
 | /aot spawntitan (type) (location) (world)      | Spawn titan                                                             | aot.spawntitan     |
-| /aot refillgas <player>                        | Refill other/other player's gas tanks                                   | server.maintenance |
+| /aot refillgas \<player\>                      | Refill other/other player's gas tanks                                   | server.maintenance |
 | /aot killalltitans                             | Kill all loaded titans on server                                        | server.maintenance |
-| /aot firearm <add> <modifier>                  | Allow held firearm to damage titans with given damage modifier          | server.maintenance |
+| /aot firearm \<add\> \<modifier\>              | Allow held firearm to damage titans with given damage modifier          | server.maintenance |
 | /aot firearm <remove>                          | Remove held firearm from damaging titans                                | server.maintenance |
-| /aot migratedata <password> <type> <from> <to> | Migrate plugin storage to or from SQL                                   | Console Only       |
+| /aot migratedata \<password\> \<type\> \<from\> \<to\> | Migrate plugin storage to or from SQL                                   | Console Only       |
 | /aot customizevariant                          | Customize variant form with shifting/mutation points                    | aot.progression    |
-| /aot test rock <size> (block)                  | Simulate rock throw from player, or at given location                   | server.maintenance |
-| /aot shiftingpoints set <player> <value>       | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
-| /aot shiftingpoints add <player> <value>       | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
-| /aot resetshiftingtree <player> <refund>       | Reset all unlocked variant customization and or refund allocated points | server.maintenance |
+| /aot test rock \<size\> (block)                | Simulate rock throw from player, or at given location                   | server.maintenance |
+| /aot shiftingpoints set \<player\> \<value\>   | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
+| /aot shiftingpoints add \<player\> \<value\>   | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
+| /aot resetshiftingtree \<player\> \<refund\>   | Reset all unlocked variant customization and or refund allocated points | server.maintenance |
