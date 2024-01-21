@@ -6,8 +6,8 @@ This wiki is created to organise AoT development.
 
 ## Commands
 
-Most commands con the server will either start with `/aot command` for player facing onces, and others will be run alone. The minecraft:execute  
-command may also be used for the purpose of triggering the command at a certain event such as spawning a rock elsewhere besides the player, or  
+Most commands con the server will either start with `/aot command` for player facing onces, and others will be run alone. The minecraft:execute
+command may also be used for the purpose of triggering the command at a certain event such as spawning a rock elsewhere besides the player, or
 spawning a titan offset from a given location
 
 - `()` Optional command argument
