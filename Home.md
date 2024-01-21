@@ -23,7 +23,7 @@ Note some player facing commands will require either OP or `aot.moderation` to s
 | /deshift (player)      | Deshift self/other player                                                            | aot.enabled |
 | /tks (player)          | Show titan kill stats of self/other player                                           | aot.enabled |
 | /toptks                | Show players with top tks total stat                                                 | aot.enabled |
-| /setform               | List your own titan forms and select shift form when shift is used with no arguments | aot.enabled |
+| /setform               | List your own titan forms, and select shift form when shift is used with no arguments| aot.enabled |
 | /writetks (player)     | Export tks stats to held blank writable book of self/other player                    | aot.enabled |
 
 ### Staff Commands
@@ -43,7 +43,7 @@ Note some player facing commands will require either OP or `aot.moderation` to s
 | /aot firearm <remove>                          | Remove held firearm from damaging titans                                | server.maintenance |
 | /aot migratedata \<password\> \<type\> \<from\> \<to\> | Migrate plugin storage to or from SQL                                   | Console Only       |
 | /aot customizevariant                          | Customize variant form with shifting/mutation points                    | aot.progression    |
-| /aot test rock \<size\> (block)                | Simulate rock throw from player, or at given location                   | server.maintenance |
+| /aot test rock \<size\> (block)                | Simulate rock throw from player, or given location                      | server.maintenance |
 | /aot shiftingpoints set \<player\> \<value\>   | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
 | /aot shiftingpoints add \<player\> \<value\>   | Modify player's unallocated shifting/mutation points to spend           | server.maintenance |
 | /aot resetshiftingtree \<player\> \<refund\>   | Reset all unlocked variant customization and or refund allocated points | server.maintenance |
