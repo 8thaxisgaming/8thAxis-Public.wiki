@@ -10,3 +10,4 @@ When WorldGuard is on the server, a number of custom flags will be added to cont
 | MANEUVER_GEAR           | If denied, disable maneuvering gear use | true
 | MANEUVERING_FUEL_LOSS   | If denied, manuevering gear consumes no fuel | true
 | TITAN_TRAVEL_PERMITTED  | If denied, block titan pathing to players in region, and warn shifters of humanizing when they enter | true
+| PLAYER_GRAPPLING        | If denied, 3DMG grapples will ignore player entities | true
