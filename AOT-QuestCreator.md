@@ -50,6 +50,30 @@ An example for specific titan kill quests:
             goal: 10
     starts_at: 1
 ```
+### Using Config/NPC titans as QuestObjects.
+
+When creating a custom titan you have to give a `titan-id`, this is also the same name that is used to spawn the titan in game. To use these titans as quest objects you have to have the `titan-id` & `display-name` being the same.
+
+This is a snippet of a titan config:
+```
+TitanQuest:
+  display: TitanQuest
+  health: 100
+  armor: 50
+```
+To use this titan as a quest object you have to use the `titan-id` after the `titan_type`.
+See the example:
+
+```
+type: PLAYER_TITAN_KILL   
+        goal: 10
+        titan_type: TitanQuest
+        goals:
+          0:
+            types: GIANT
+            names: `This does not have to be the same name from what I tested but I advise putting the same name here`
+            goal: 10
+```
 
 ### AOT Quest starting conditions with AOT placeholders
 
