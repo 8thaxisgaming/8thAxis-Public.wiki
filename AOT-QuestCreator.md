@@ -68,3 +68,6 @@ The current placeholders supplied by the AOT plugins are `%aot_tks%`, `%aot_stre
 * tks returns current combined TKS.
 * streak returns players highest achieved streak.
 * shifting_point returns un-used shifting points
+
+### Future concepts
+*In the future we might look into adding more objectives such as `SHIFTER_PLAYER_KILLS`, `SHIFTER_SHIFTER_KILLS`, `PLAYER_SHIFTER_KILLS`, `PLAYER_TITAN_GUN_KILLS`*
