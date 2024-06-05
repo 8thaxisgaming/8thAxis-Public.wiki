@@ -31,7 +31,8 @@ Example for counting all titan kills:
             goal: 250
 ```
 
-Example for counting specified titan in this case a cognitised:
+For counting specific titans you have to make use of the `titan_type:` this method checks which titan to track and count kills from.
+An example for specific titan kill quests:
 ``` 1:
     objects:
 
