@@ -1,1 +1,1 @@
-*In the future we might look into adding more objectives such as `SHIFTER_PLAYER_KILLS`, `SHIFTER_SHIFTER_KILLS`, `PLAYER_SHIFTER_KILLS`, `PLAYER_TITAN_GUN_KILLS`*
+Kaldron and Woetoe
