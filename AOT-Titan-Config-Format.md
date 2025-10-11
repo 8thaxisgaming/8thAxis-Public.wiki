@@ -4,7 +4,7 @@ Custom titans are defined in text in the plugin's data folder. These allow the s
 
 The display name of a titan will use the format of Adventure API's mini message found here (https://docs.advntr.dev/minimessage/format.html). This will involve tags such as `<red></red>`, `<#00ff00></#00ff00>`, or `<bold></bold>` among other tags. Writing a tag with no closing one will have that tag affect the text to the end
 
-To create a titan, you will need to have to edit an existing YAML-type file or create a new one in the following path:
+To create a titan, you will need to have to edit an existing YAML-type file or create a new one in the following path:  
 / plugins / AOT / Titans /
 
 # YAML Config Titan Format
