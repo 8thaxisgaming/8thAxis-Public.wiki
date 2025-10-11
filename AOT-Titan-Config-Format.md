@@ -1,8 +1,11 @@
 # Custom Titans
 
-Custom titans are defined in text in the plugin's data folder. These allow the stats of a titan to be customized, for it to manifest as a MythicMob, to have normal titan abilities to use, or have spawning rules. These are defined in the file `npcforms.yml`, and while the server is running the command `/reloadtitanconfig` can be used to update changes for spawning these in-game. The example below goes over the format and a number of the default values. The mythicmob, spawning, and abilities blocks are optional, and so are all the stats. If not set they will use default values.
+Custom titans are defined in text in the plugin's data folder. These allow the stats of a titan to be customized, for it to manifest as a MythicMob, to have normal titan abilities to use, or to have spawning rules. These are defined in the file `npcforms.yml`, and while the server is running, the command `/reloadtitanconfig` can be used to update changes for spawning these in-game. The example below goes over the format and several default values. The mythicmob, spawning, and abilities blocks are optional, and so are all the stats. If not set, they will use default values.
 
 The display name of a titan will use the format of Adventure API's mini message found here (https://docs.advntr.dev/minimessage/format.html). This will involve tags such as `<red></red>`, `<#00ff00></#00ff00>`, or `<bold></bold>` among other tags. Writing a tag with no closing one will have that tag affect the text to the end
+
+To create a titan, you will need to have to edit an existing YAML-type file or create a new one in the following path:
+/ plugins / AOT / Titans /
 
 # YAML Config Titan Format
 
