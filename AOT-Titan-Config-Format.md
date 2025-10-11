@@ -30,7 +30,8 @@ Default-Titan:
     canTrample: true
     hasai: true
     entityRange: 20
-# The abilities section handles the listed titan abilities, as well as the frequency/rate they are used. (List of abilities found below)
+# The abilities section handles the listed titan abilities, as well as the frequency/rate they are used.
+# (List of abilities found below)
   abilities:
     Stomp: 0.5
     Jump: 0.5
@@ -53,7 +54,8 @@ Default-Titan:
       - Region1
       - Region2
 
-# This example below is used for a titan that utilizes an entity that isn't the giant. (List of usable entities found below)
+# This example below is used for a titan that utilizes an entity that isn't the giant.
+# (List of usable entities found below)
 
 Default-Zombie:
   entity: ZOMBIE
