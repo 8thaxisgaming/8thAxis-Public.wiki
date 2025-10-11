@@ -4,7 +4,10 @@ Custom titans are defined in text in the plugin's data folder. These allow the s
 
 The display name of a titan will use the format of Adventure API's mini message found here (https://docs.advntr.dev/minimessage/format.html). This will involve tags such as `<red></red>`, `<#00ff00></#00ff00>`, or `<bold></bold>` among other tags. Writing a tag with no closing one will have that tag affect the text to the end
 
+# YAML Config Titan Format
+
 ```[yml]
+
 # Below is the ID of the titan, used by the command to spawn it in-game. Making more than 1 titan with the same ID typically leads to issues.
 Default-Titan:
 # The display allows you to edit the displayed name of the titan in-game.
@@ -93,16 +96,16 @@ Default-Zombie:
 ## Entity Types
 Below is a list of the types of entities usable for titans. (not including the giant)
 
-> ZOMBIE
-> BABY_ZOMBIE
-> SKELETON
-> CREEPER
-> ENDERMAN
-> HOGLIN
-> IRON_GOLEM
-> PIGLIN
-> VILLAGER
-> WARDEN
+> ZOMBIE  
+> BABY_ZOMBIE  
+> SKELETON  
+> CREEPER  
+> ENDERMAN  
+> HOGLIN  
+> IRON_GOLEM  
+> PIGLIN  
+> VILLAGER  
+> WARDEN  
 
 ## Abilities
 Below is a list of abilities that can be used with a custom titan.
