@@ -8,7 +8,8 @@ The display name of a titan will use the format of Adventure API's mini message 
 
 ```[yml]
 
-# Below is the ID of the titan, used by the command to spawn it in-game. Making more than 1 titan with the same ID typically leads to issues.
+# Below is the ID of the titan, used by the command to spawn it in-game.
+# Making more than 1 titan with the same ID typically leads to issues.
 Default-Titan:
 # The display allows you to edit the displayed name of the titan in-game.
   display: "Default-Titan-Example-Purpose"
