@@ -1,5 +1,9 @@
 ## AOT QuestCreator integration
 
+
+The AOT plugin has been moved to the Beton Quest plugin as of October 2025. Quest Creator will no longer be supported unless further decisions are made.
+
+
 ### Introduction
 
 To create quests for AOT based gameplay, such as titan killing, has a bridge been made between these two plugins.
