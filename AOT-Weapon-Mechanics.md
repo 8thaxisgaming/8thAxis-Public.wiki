@@ -5,7 +5,7 @@
 The AOT plugin utilizes the Weapon Mechanics plugin for the use of ranged weapons, being able to damage Titans' armor, and kill them.
 Thunder spears will be the main example of the integration of this plugin, as they are the primary use and purpose of these plugins working together.
 
-## YAML File formatting
+#### YAML File formatting
 
 Settings creator for Weapon Mechanics items is all done in the config files for the plugin and not in the AOT plugin files.
 The addition of the AOT integration in the weapon's config file can be done anywhere in the file as long as it is formatted correctly.
@@ -30,6 +30,6 @@ You will need to edit an existing YAML file or create a new one, or even a folde
 
 ```
 
-## Known Issues:
+#### Known Issues:
 
 Killing a titan via a Weapon Mechanics weapon does not add it to the player's TKS
