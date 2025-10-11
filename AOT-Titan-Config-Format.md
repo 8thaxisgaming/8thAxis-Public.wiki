@@ -58,6 +58,8 @@ Default-Titan:
 # (List of usable entities found below)
 
 Default-Zombie:
+# entity determines the type of entity that is used for the titan.
+# if there is no entity option, the titan will default to giant.
   entity: ZOMBIE
   display: "Default-Zombie-Example-Purpose"
   stats:
