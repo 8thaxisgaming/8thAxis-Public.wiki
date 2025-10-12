@@ -29,7 +29,3 @@ You will need to edit an existing YAML file or create a new one, or even a folde
     Titan-Damage: 5.0
 
 ```
-
-## Known Issues:
-
-Killing a titan via a Weapon Mechanics weapon does not add it to the player's TKS
