@@ -2,7 +2,7 @@
 
 # Introduction
 
-As of Minecraft version 1.21.8, the AOT plugin now uses Beton Quest and will drop support for Quest Creator, which was last used in version 1.20.2.
+As of Minecraft version 1.21.8, the AOT plugin now uses the Beton Quest plugin and is dropping support for the Quest Creator plugin, which was last used in version 1.20.2.
 The AOT plugin utilizes the Beton Quest Plugin for the use of in-game content. The plugin itself has a lot more to it than just AOT integration, which can be found via the following link: https://betonquest.org/RELEASE/Documentation/Overview  
 All other commands and quest objective settings will be found on the Beton Quest wiki and will not be covered here.  
 
