@@ -1,8 +1,8 @@
+## NOTICE
+
+The AOT plugin has been moved on to the Beton Quest plugin as of October 2025, in Minecraft version 1.21.8. Quest Creator was last used for version 1.20.2, and will no longer be supported unless further decisions are made.
+
 ## AOT QuestCreator integration
-
-
-The AOT plugin has been moved to the Beton Quest plugin as of October 2025. Quest Creator will no longer be supported unless further decisions are made.
-
 
 ### Introduction
 
