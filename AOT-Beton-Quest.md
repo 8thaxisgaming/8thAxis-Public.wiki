@@ -6,15 +6,30 @@ As of Minecraft version 1.21.8, the AOT plugin now uses Beton Quest and will dro
 The AOT plugin utilizes the Beton Quest Plugin for the use of in-game content. The plugin itself has a lot more to it than just AOT integration, which can be found via the following link: https://betonquest.org/RELEASE/Documentation/Overview  
 All other commands and quest objective settings will be found on the Beton Quest wiki and will not be covered here.  
 
-## YAML Quest Objective Config Format
+# YAML Quest Objective Config Format
 
 The following format for the config file for a quest objective can be found in the path below
 *Replace [questnamehere] with the proper name of the quest accordingly.*
 / plugins / BetonQuest / QuestPackages / [questnamehere] / objectives/yml
 
-### Generic Kill Quest
+## Quest Objective Overview
 
 There are many ways to create a quest objective with AOT integration; the simplest to start with is to require the player to kill any titan type.
+Many different objective types and variables can be specified, which can allow you to make all sorts of different quest types.
+All of which will be briefly specified below and will be expanded on further down the page.
+
+> titankill [amount] titan:[name,name,name]  
+> shifterkill [amount] titan:[name,name,name]  
+> eyeslicer [amount] titan:[name,name,name]  
+> kneeslicer [amount] titan:[name,name,name]  
+> shiftertitankill [amount] titan:[name,name,name]  
+> shiftershifterkill [amount] titan:[name,name,name]  
+> hookland [block type] [amount]  
+> hookrelease [amount]  
+> grabsavior [amount] titan:[name,name,name]  
+
+### Generic Kill Quest Objective
+
 Seen below is an objective that requires the player to kill 10 total titans.
 
 ``` [yml]
@@ -24,29 +39,113 @@ objectives:
 
 ```
 
-### Specific Kill Quest
+### Specific Kill Quest Objective
 
 To create an objective that requires a player to kill a specific type of titan, you will need to specify it by adding the "titan: " attribute to the objective.
-The example below requires the player to kill 10 abnormal titans.
 When specifying a titan, it's not the ID that is used but the display name of the titan.
 All coloring, spaces, or other text styles like bold or italics will be ignored.
-A titan that may be called "&cAbnormal Titan" will register as "AbnormalTitan" in the quest objective. (Capitalization is still required)
+A titan that may be called "&cAbnormal Titan" will register as "AbnormalTitan" in the quest objective. (Capitalization is still required)  
+
+The examples below specify how you can require a specific type, and multiple specific types.
 
 ``` [yml]
 
 objectives:
   TitanKillObjAbnormal: "titankill 10 titan:AbnormalTitan notify events:ExampleEvent"
+  TitanKillObjAbnormal: "titankill 10 titan:AbnormalTitan,AberrantTitan,CognizantTitan notify events:ExampleEvent"
 
 ```
 
-### Shifter Kill Quest
+### Shifter Kill Quest Objective
 
-The example below requires a player to kill 2 shifters. (Players who are in any titan form)
-You are not currently able to specify a specific titan form or player's form to kill.
+The example below requires a player to kill 2 Shifters. (Players who are in any titan form)
+You are not currently able to specify a shifted player to kill.
 
 ``` [yml]
 
 objectives:
   TitanKillObjShifters: "shifterkill 2 notify events:ExampleEvent"
+
+```
+
+### Titan Eye Slice Quest Objective
+
+Cutting a certain part of a titan can also be able to be defined as a quest objective.
+The example below requires the player to slice any titan's eyes 5 times.
+You are not able to specify a specific titan type for this objective.
+
+``` [yml]
+
+objectives:
+  TitanSlicingEyes: "eyeslicer 5 notify events:ExampleEvent"
+
+```
+
+### Titan Knee Slice Quest Objective
+
+The example below requires the player to slice any titan's knees 5 times.
+You are not able to specify a specific titan type for this objective.
+
+``` [yml]
+
+objectives:
+  TitanSlicingKnees: "kneeslicer 5 notify events:ExampleEvent"
+
+```
+
+### Killing Titans as a Shifter
+
+An objective for needing to kill Titans and even Shifters can be defined in a quest objective as well.
+The example below requires a player to kill 5 NPC titans as a Shifter.
+
+``` [yml]
+
+objectives:
+  killTitansAsShifter: "shiftertitankill 5 notify events:ExampleEvent"
+
+```
+
+### Killing Shifters as a Shifter
+
+The example below requires a player to kill 5 Shifters as a Shifter.
+
+``` [yml]
+
+objectives:
+  killShiftersAsShifter: "shiftershifterkill 5 notify events:ExampleEvent"
+
+```
+
+### 3DMG hook block type
+
+Hooking and unhooking a block can be specified in a quest objective as well.
+The example below would require a player to hook a dirt block 5 times with their 3DMG gear.
+
+``` [yml]
+
+objectives:
+  3DMGHook: "hookland DIRT 5 right left notify events:ExampleEvent"
+
+```
+
+### 3DMG Unhook
+
+The example below would require a player to unhook 5 times with their 3DMG gear.
+
+``` [yml]
+
+objectives:
+  3DMGUnhook: "hookrelease 5 right notify events:ExampleEvent"
+
+```
+
+### Grab Saving
+
+The example below requires a player to save 10 players from a Titan's grasp before they die.
+
+``` [yml]
+
+objectives:
+  SavingPlayers: "grabsavior 10 notify events:ExampleEvent"
 
 ```
