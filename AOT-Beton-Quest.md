@@ -48,14 +48,13 @@ objectives:
 
 ```
 
-### Specific Kill Quest Objective
-
-To create an objective that requires a player to kill a specific type of titan, you will need to specify it by adding the "titan: " attribute to the objective.
+To create an objective that requires a player to kill a specific type of titan, you will need to specify it by adding the "titan: " attribute to the objective. When no titan is specified, the quest will count any titan killed towards the objective goal.
 When specifying a titan, it's not the ID that is used but the display name of the titan.
 All coloring, spaces, or other text styles like bold or italics will be ignored.
 A titan that may be called "&cAbnormal Titan" will register as "AbnormalTitan" in the quest objective. (Capitalization is still required)  
 
-The examples below specify how you can require a specific type, and multiple specific types.
+The examples below specify how you can require a specific type and multiple specific types.  
+The "titankill" objective is formatted as **titankill [amount] titan:[name,name,name]**  
 
 ``` [yml]
 
@@ -69,6 +68,7 @@ objectives:
 
 The example below requires a player to kill 2 Shifters. (Players who are in any titan form)
 You are not currently able to specify a shifted player to kill.
+The "shifterkill" objective is formatted as **shifterkill [amount] titan:[name,name,name]**  
 
 ``` [yml]
 
@@ -82,6 +82,7 @@ objectives:
 Cutting a certain part of a titan can also be able to be defined as a quest objective.
 The example below requires the player to slice any titan's eyes 5 times.
 You are not able to specify a specific titan type for this objective.
+The "eyeslicer" objective is formatted as **eyeslicer [amount] titan:[name,name,name]**  
 
 ``` [yml]
 
@@ -94,6 +95,7 @@ objectives:
 
 The example below requires the player to slice any titan's knees 5 times.
 You are not able to specify a specific titan type for this objective.
+The "kneeslicer" objective is formatted as **kneeslicer [amount] titan:[name,name,name]**  
 
 ``` [yml]
 
@@ -106,6 +108,7 @@ objectives:
 
 An objective for needing to kill Titans and even Shifters can be defined in a quest objective as well.
 The example below requires a player to kill 5 NPC titans as a Shifter.
+The "shiftertitankill" objective is formatted as **shiftertitankill [amount] titan:[name,name,name]** 
 
 ``` [yml]
 
@@ -117,6 +120,7 @@ objectives:
 ### Killing Shifters as a Shifter
 
 The example below requires a player to kill 5 Shifters as a Shifter.
+The "shiftershifterkill" objective is formatted as **shiftershifterkill [amount] titan:[name,name,name]** 
 
 ``` [yml]
 
@@ -129,7 +133,8 @@ objectives:
 
 Hooking and unhooking a block can be specified in a quest objective as well.
 The example below would require a player to hook a dirt block 5 times with their 3DMG gear.
-
+The "hookland" objective is formatted as **hookland [block type] [amount]** 
+ 
 ``` [yml]
 
 objectives:
@@ -140,6 +145,7 @@ objectives:
 ### 3DMG Unhook
 
 The example below would require a player to unhook 5 times with their 3DMG gear.
+The "hookrelease" objective is formatted as **hookrelease [amount]**  
 
 ``` [yml]
 
@@ -151,6 +157,7 @@ objectives:
 ### Grab Saving
 
 The example below requires a player to save 10 players from a Titan's grasp before they die.
+The "grabsavior" objective is formatted as **grabsavior [amount] titan:[name,name,name]**  
 
 ``` [yml]
 
