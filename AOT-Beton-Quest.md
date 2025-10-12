@@ -38,7 +38,7 @@ All of which will be briefly specified below and will be expanded on further dow
 **grabsavior [amount] titan:[name,name,name]**  
 
 
-### Generic Kill Quest Objective
+### Generic Kill
 
 Seen below is an objective that requires the player to kill 10 total titans.
 
@@ -65,7 +65,7 @@ objectives:
 
 ```
 
-### Shifter Kill Quest Objective
+### Shifter Kill
 
 The example below requires a player to kill 2 Shifters. (Players who are in any titan form)
 You are not currently able to specify a shifted player to kill.
@@ -78,7 +78,7 @@ objectives:
 
 ```
 
-### Titan Eye Slice Quest Objective
+### Titan Eye Slice
 
 Cutting a certain part of a titan can also be able to be defined as a quest objective.
 The example below requires the player to slice any titan's eyes 5 times.
@@ -92,7 +92,7 @@ objectives:
 
 ```
 
-### Titan Knee Slice Quest Objective
+### Titan Knee Slice
 
 The example below requires the player to slice any titan's knees 5 times.
 You are not able to specify a specific titan type for this objective.
@@ -130,7 +130,7 @@ objectives:
 
 ```
 
-### 3DMG hook block type
+### 3DMG hooking block type
 
 Hooking and unhooking a block can be specified in a quest objective as well.
 The example below would require a player to hook a dirt block 5 times with their 3DMG gear.
@@ -143,7 +143,7 @@ objectives:
 
 ```
 
-### 3DMG Unhook
+### 3DMG Unhooking
 
 The example below would require a player to unhook 5 times with their 3DMG gear.
 The "hookrelease" objective is formatted as **hookrelease [amount]**  
