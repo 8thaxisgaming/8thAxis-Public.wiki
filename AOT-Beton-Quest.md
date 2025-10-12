@@ -11,7 +11,7 @@ All other commands and quest objective settings will be found on the Beton Quest
 
 The following format for the config file for a quest objective can be found in the path below.  
 *Replace [questnamehere] with the proper name of your quest accordingly.*  
-**/ plugins / BetonQuest / QuestPackages / [questnamehere] / objectives/yml**
+**/ plugins / BetonQuest / QuestPackages / [questnamehere] / objectives.yml**
 
 ## Quest Objective Overview
 
