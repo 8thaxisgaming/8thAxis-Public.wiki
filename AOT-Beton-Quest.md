@@ -19,23 +19,23 @@ There are many ways to create a quest objective with AOT integration; the simple
 Many different objective types and variables can be specified, which can allow you to make all sorts of different quest types.
 All of which will be briefly specified below and will be expanded on further down the page.
 
-**titankill [amount] titan:[name,name,name]**  
+- '**titankill [amount] titan:[name,name,name]**'  
 
-**shifterkill [amount] titan:[name,name,name]**  
+- '**shifterkill [amount] titan:[name,name,name]**'  
 
-**eyeslicer [amount] titan:[name,name,name]**  
+- '**eyeslicer [amount] titan:[name,name,name]**'  
 
-**kneeslicer [amount] titan:[name,name,name]**  
+- '**kneeslicer [amount] titan:[name,name,name]**'  
 
-**shiftertitankill [amount] titan:[name,name,name]**  
+- '**shiftertitankill [amount] titan:[name,name,name]**'  
 
-**shiftershifterkill [amount] titan:[name,name,name]**  
+- '**shiftershifterkill [amount] titan:[name,name,name]**'  
 
-**hookland [block type] [amount]**  
+- '**hookland [block type] [amount]**'  
 
-**hookrelease [amount]**  
+- '**hookrelease [amount]**'  
 
-**grabsavior [amount] titan:[name,name,name]**  
+- '**grabsavior [amount] titan:[name,name,name]**'  
 
 
 ### Generic Kill
