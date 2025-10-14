@@ -67,14 +67,16 @@ objectives:
 
 ### Shifter Kill
 
-The example below requires a player to kill 2 Shifters. (Players who are in any titan form)
+The example below requires a player to kill 1 Shifter. (Players who are in any titan form)
+Additionally, you can specify a titan form that the player is required to kill.
 You are not currently able to specify a shifted player to kill.
 The "shifterkill" objective is formatted as **"ExampleObj: shifterkill [amount] titan:[name,name,name]"**  
 
 ``` [yml]
 
 objectives:
-  TitanKillObjShifters: "shifterkill 2 notify events:ExampleEvent"
+  TitanKillObjShifters: "shifterkill 1 notify events:ExampleEvent"
+  TitanKillObjShifters: "shifterkill 1 titan:Infiltrator,Fortifier notify events:ExampleEvent"
 
 ```
 
