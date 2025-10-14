@@ -55,7 +55,7 @@ All coloring, spaces, or other text styles like bold or italics will be ignored.
 A titan that may be called "&cAbnormal Titan" will register as "AbnormalTitan" in the quest objective. (Capitalization is still required)  
 
 The examples below specify how you can require a specific type and multiple specific types.  
-The "titankill" objective is formatted as `"ExampleObj: titankill [amount] titan:[name,name,name]"`  
+The "titankill" objective is formatted as `ExampleObj: "titankill [amount] titan:[name,name,name]"`  
 
 ``` [yml]
 
