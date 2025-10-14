@@ -49,7 +49,7 @@ objectives:
 
 ```
 
-To create an objective that requires a player to kill a specific type of titan, you will need to specify it by adding the "titan: " attribute to the objective. When no titan is specified, the quest will count any titan killed towards the objective goal.
+To create an objective that requires a player to kill a specific type of titan, you will need to specify it by adding the "titan: " attribute to the objective. To specify several titans you want to count towards the objective, you must separate the titan names with a comma. When no titan is specified, the quest will count any titan killed towards the objective goal.
 When specifying a titan, it's not the ID that is used but the display name of the titan.
 All coloring, spaces, or other text styles like bold or italics will be ignored.
 A titan that may be called "&cAbnormal Titan" will register as "AbnormalTitan" in the quest objective. (Capitalization is still required)  
