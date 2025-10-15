@@ -31,9 +31,9 @@ All of which will be briefly specified below and will be expanded on further dow
 
 - `shiftershifterkill [amount] titan:[name,name,name]`  
 
-- `hookland [block type] [amount]`  
+- `hookland [block type] [amount] [right] [left]`  
 
-- `hookrelease [amount]`  
+- `hookrelease [amount] [right] [left]`  
 
 - `grabsavior [amount] titan:[name,name,name]`  
 
