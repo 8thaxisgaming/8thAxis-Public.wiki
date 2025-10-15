@@ -150,7 +150,7 @@ objectives:
 
 Just like the hookland objective, hookrelease requires you to specify which hooks with 3DMG will count towards the goal.
 The example below would require a player to unhook 5 times with their 3DMG gear.  
-The "hookrelease" objective is formatted as `ExampleObj: "hookrelease [amount]"`  
+The "hookrelease" objective is formatted as `ExampleObj: "hookrelease [amount] [right] [left]"`  
 
 ``` [yml]
 
