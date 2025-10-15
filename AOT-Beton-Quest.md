@@ -135,8 +135,9 @@ objectives:
 ### 3DMG hooking block type
 
 Hooking and unhooking a block can be specified in a quest objective as well.
+The hookland objective requires you to specify a block, as well as specifying which hooks, or if both, count towards the objective goal.
 The example below would require a player to hook a dirt block 5 times with their 3DMG gear.  
-The "hookland" objective is formatted as `ExampleObj: "hookland [block type] [amount]"` 
+The "hookland" objective is formatted as `ExampleObj: "hookland [block type] [amount] [right] [left]"` 
  
 ``` [yml]
 
@@ -147,6 +148,7 @@ objectives:
 
 ### 3DMG Unhooking
 
+Just like the hookland objective, hookrelease requires you to specify which hooks with 3DMG will count towards the goal.
 The example below would require a player to unhook 5 times with their 3DMG gear.  
 The "hookrelease" objective is formatted as `ExampleObj: "hookrelease [amount]"`  
 
