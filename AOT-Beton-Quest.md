@@ -122,13 +122,13 @@ objectives:
 
 ### Killing Shifters as a Shifter
 
-The example below requires a player to kill 5 Shifters as a Shifter.  
+The example below requires a player to kill 1 Shifter as a Shifter.  
 The "shiftershifterkill" objective is formatted as `ExampleObj: "shiftershifterkill [amount] titan:[name,name,name]"` 
 
 ``` [yml]
 
 objectives:
-  killShiftersAsShifter: "shiftershifterkill 5 notify events:ExampleEvent"
+  killShiftersAsShifter: "shiftershifterkill 1 notify events:ExampleEvent"
 
 ```
 
@@ -136,13 +136,14 @@ objectives:
 
 Hooking and unhooking a block can be specified in a quest objective as well.
 The hookland objective requires you to specify a block, as well as specifying which hooks, or if both, count towards the objective goal.
+Right means only the right hook will count; the same goes for left. Specifying both hooks requires the player to hook a block with both hooks at once.
 The example below would require a player to hook a dirt block 5 times with their 3DMG gear.  
 The "hookland" objective is formatted as `ExampleObj: "hookland [block type] [amount] [right] [left]"` 
  
 ``` [yml]
 
 objectives:
-  3DMGHook: "hookland DIRT 5 right left notify events:ExampleEvent"
+  3DMGHook: "hookland DIRT 5 right notify events:ExampleEvent"
 
 ```
 
