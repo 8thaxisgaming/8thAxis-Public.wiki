@@ -16,6 +16,8 @@ To create a titan, you will need to have to edit an existing YAML-type file or c
 Default-Titan:
 # The display allows you to edit the displayed name of the titan in-game.
   display: "Default-Titan-Example-Purpose"
+# entity determines the type of entity that is used for the titan.
+  entity: ZOMBIE
 # The stats section handles options that edit the titan's attributes
   stats:
     health: 100
@@ -62,8 +64,6 @@ Default-Titan:
 # (List of usable entities found below)
 
 Default-Zombie:
-# entity determines the type of entity that is used for the titan.
-# if there is no entity option, the titan will default to giant.
   entity: ZOMBIE
   display: "Default-Zombie-Example-Purpose"
   stats:
