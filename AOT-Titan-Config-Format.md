@@ -17,7 +17,7 @@ Default-Titan:
 # The display allows you to edit the displayed name of the titan in-game.
   display: "Default-Titan-Example-Purpose"
 # entity determines the type of entity that is used for the titan.
-  entity: ZOMBIE
+  entity: GIANT
 # The stats section handles options that edit the titan's attributes
   stats:
     health: 100
