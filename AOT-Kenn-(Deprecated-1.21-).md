@@ -1,3 +1,5 @@
+### This page is deprecated 1.21+
+
 ## Creating a Offhand Kenn
 
 This is quite easy, a normal vanilla shield is a offhand kenn.
